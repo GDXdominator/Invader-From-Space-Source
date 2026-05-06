@@ -1,0 +1,15 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Invader From Space:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Invader_From_Space_jar</output-path>
+    <root id="archive" name="Invader From Space.jar">
+      <element id="module-output" name="Invader From Space" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/Libraries/core.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/Libraries/minim.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/Libraries/jl1.0.1.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/Libraries/jsminim.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/Libraries/mp3spi1.9.5.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/Libraries/tritonus_aos.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/Libraries/tritonus_share.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>

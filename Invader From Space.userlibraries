@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="Libraries">
+    <archive path="C:/Users/Vince/IdeaProjects/Invader From Space/Libraries/core.jar" />
+    <archive path="C:/Users/Vince/IdeaProjects/Invader From Space/Libraries/minim.jar" />
+    <archive path="C:/Users/Vince/IdeaProjects/Invader From Space/Libraries/jl1.0.1.jar" />
+    <archive path="C:/Users/Vince/IdeaProjects/Invader From Space/Libraries/jsminim.jar" />
+    <archive path="C:/Users/Vince/IdeaProjects/Invader From Space/Libraries/mp3spi1.9.5.jar" />
+    <archive path="C:/Users/Vince/IdeaProjects/Invader From Space/Libraries/tritonus_aos.jar" />
+    <archive path="C:/Users/Vince/IdeaProjects/Invader From Space/Libraries/tritonus_share.jar" />
+  </library>
+</eclipse-userlibraries>
+
